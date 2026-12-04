@@ -76,15 +76,37 @@ O objetivo foi colocar em prática conceitos de desenvolvimento de jogos, progra
 
 ## 🚀 Como executar
 
-1. Instale a [Godot Engine](https://godotengine.org/).
-2. Clone este repositório:
+A forma mais simples de jogar é baixar o executável correspondente ao seu sistema operacional na página de [Releases](https://github.com/IanSouzaVL/PROAGRUPAR-Integrador/releases).
+
+### 🪟 Windows
+
+1. Acesse a [página de Releases](https://github.com/IanSouzaVL/PROAGRUPAR-Integrador/releases).
+2. Baixe o arquivo destinado ao Windows.
+3. Extraia os arquivos, caso o download esteja compactado.
+4. Execute o arquivo `.exe` do jogo.
+
+### 🐧 Linux
+
+1. Acesse a [página de Releases](https://github.com/IanSouzaVL/PROAGRUPAR-Integrador/releases).
+2. Baixe o arquivo destinado ao Linux.
+3. Extraia os arquivos, caso necessário.
+4. Dê permissão de execução ao arquivo:
 
    ```bash
-   git clone <url-do-repositorio>
+   chmod +x nome-do-jogo
    ```
 
-3. Abra o projeto pelo arquivo `project.godot`.
-4. Execute a cena principal pelo botão **Play** da Godot.
+5. Execute-o pelo terminal:
+
+   ```bash
+   ./nome-do-jogo
+   ```
+
+> ⚠️ Os executáveis disponibilizados foram gerados para sistemas **64-bit**. A compatibilidade com sistemas **32-bit não é garantida**.
+
+### 🧑‍💻 Executar pela Godot
+
+Se quiser abrir o projeto-fonte, instale a [Godot Engine](https://godotengine.org/), importe o arquivo `project.godot` e execute a cena principal pelo botão **Play**.
 
 ---
 
