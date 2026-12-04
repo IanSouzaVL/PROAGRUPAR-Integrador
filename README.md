@@ -81,26 +81,28 @@ A forma mais simples de jogar é baixar o executável correspondente ao seu sist
 ### 🪟 Windows
 
 1. Acesse a [página de Releases](https://github.com/IanSouzaVL/PROAGRUPAR-Integrador/releases).
-2. Baixe o arquivo destinado ao Windows.
+2. Baixe o arquivo `MagoArretado.exe`.
 3. Extraia os arquivos, caso o download esteja compactado.
-4. Execute o arquivo `.exe` do jogo.
+4. Execute o arquivo `MagoArretado.exe`.
 
 ### 🐧 Linux
 
 1. Acesse a [página de Releases](https://github.com/IanSouzaVL/PROAGRUPAR-Integrador/releases).
-2. Baixe o arquivo destinado ao Linux.
+2. Baixe o arquivo `MagoArretado.x86_64`.
 3. Extraia os arquivos, caso necessário.
 4. Dê permissão de execução ao arquivo:
 
    ```bash
-   chmod +x nome-do-jogo
+   chmod +x MagoArretado.x86_64
    ```
 
 5. Execute-o pelo terminal:
 
    ```bash
-   ./nome-do-jogo
+   ./MagoArretado.x86_64
    ```
+
+> O arquivo Linux da Release chama-se `MagoArretado.x86_64`. O prefixo `./` informa ao terminal que o executável está na pasta atual. Se você renomear o arquivo ou salvá-lo com outro nome, substitua `MagoArretado.x86_64` pelo novo nome nos dois comandos.
 
 > ⚠️ Os executáveis disponibilizados foram gerados para sistemas **64-bit**. A compatibilidade com sistemas **32-bit não é garantida**.
 
