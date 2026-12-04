@@ -6,7 +6,6 @@ var chave = false
 var posicaoPlayer
 var residencial = false
 
-var animation_player: AnimationPlayer
 var currentTimePos
 
 var pontuacao = 0
